@@ -1,0 +1,14 @@
+export type RequirementState =
+  | "INTAKE"
+  | "CLARIFYING"
+  | "PRD_DRAFTED"
+  | "REVIEWING"
+  | "APPROVED"
+  | "PACKAGED"
+  | "IN_DELIVERY"
+  | "NEEDS_ACCEPTANCE"
+  | "ACCEPTED"
+  | "DEPLOYED"
+  | "CHANGES_REQUESTED"
+  | "ROLLED_BACK"
+  | "SUPERSEDED";

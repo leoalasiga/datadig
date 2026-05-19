@@ -1,0 +1,24 @@
+{
+  "name": "datadig",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "db:migrate": "node scripts/db-migrate.mjs",
+    "db:ping": "node scripts/db-ping.mjs",
+    "test": "node --test",
+    "serve": "node server.mjs"
+  },
+  "dependencies": {
+    "@types/node": "^25.8.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "mysql2": "^3.22.3",
+    "next": "^16.2.6",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "typescript": "^6.0.3"
+  }
+}

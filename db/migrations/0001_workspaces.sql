@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS workspaces (
+  id VARCHAR(96) PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  owner VARCHAR(255) NOT NULL DEFAULT '',
+  goal TEXT NOT NULL,
+  created_at DATETIME(3) NOT NULL,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  INDEX idx_workspaces_created_at (created_at)
+);
